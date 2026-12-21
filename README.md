@@ -1,1 +1,2 @@
 # Quiz-Exam-System
+The Quiz/MCQs Exam System is a student assessment application that will contain 3 different subjects, each having 2 multiple-choice questions (MCQs). Questions will be categorized into three difficulty levels: Easy, Medium, and Hard. The system will maintain student records, allow students to attempt quizzes, automatically calculate their scores, and display their results on a separate result page.
