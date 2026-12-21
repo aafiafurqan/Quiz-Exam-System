@@ -3,7 +3,6 @@ This is a simple Java console application for taking multiple-choice quizzes. It
 
 # Features:
 • Student Records: Register students using an ID and save their quiz history.
-
 • 3 Subjects & Difficulty Levels: Choose from 3 subjects and filter questions by EASY, MEDIUM, or HARD.
 Automatic Scoring: Gives 1 point for Easy, 2 points for Medium, and 3 points for Hard questions.
 Result Summary: Shows total points, percentage, and whether the student passed or needs more practice.
